@@ -22,4 +22,7 @@ class LibrarySettings(Document):
 		if not self.loan_period or self.loan_period <= 0:
 			frappe.throw("Loan Period must be greater than zero.")
 
+		if not self.maximum_number_of_issued_articles or self.maximum_number_of_issued_articles <= 0:
+			frappe.throw("Maximum number of issued articles must be greater than zero.")
+
 	_DOCTYPE_NAME = "Library Settings"

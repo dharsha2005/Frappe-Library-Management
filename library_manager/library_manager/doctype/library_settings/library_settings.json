@@ -19,7 +19,8 @@
   {
    "fieldname": "maximum_number_of_issued_articles",
    "fieldtype": "Int",
-   "label": "Maximum number of issued articles"
+   "label": "Maximum number of issued articles",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
